@@ -2,22 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simon Game</title>
+    <title>Simon Says</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="title-head">
-        <h1>Welcome to Simon</h1>
-        <p><strong>PRESS ANY KEY TO START</strong></p></div>
-    <div class="game-body">
-        <div class="color-block block-1" id="block-1" type="button"></div>
-        <div class="color-block block-2" id="block-2" type="button"></div>
-        <div class="color-block block-3" id="block-3" type="button"></div>
-        <div class="color-block block-4" id="block-4" type="button"></div>
-    </div>
-    <div class="highscore"><h2>HIGHSCORE: <span>0</span></h2></div>
-    <div class="turns"><span><strong>TURN</strong></span><br><span class="turn"></span></div>
+    <main class="app">
+        <header class="title-head">
+            <h1 id="title">Simon Says</h1>
+            <p id="status">Press any key or tap Start to begin</p>
+        </header>
+
+        <div class="board" id="board">
+            <div class="color-block block-1" id="block-1" role="button" aria-label="Orange pad"></div>
+            <div class="color-block block-2" id="block-2" role="button" aria-label="Red pad"></div>
+            <div class="color-block block-3" id="block-3" role="button" aria-label="Pink pad"></div>
+            <div class="color-block block-4" id="block-4" role="button" aria-label="Purple pad"></div>
+            <div class="hub">
+                <span class="hub-label">Level</span>
+                <span class="hub-level" id="level">0</span>
+            </div>
+        </div>
+
+        <section class="stats">
+            <div class="stat"><span class="stat-label">Score</span><span class="stat-value" id="score">0</span></div>
+            <div class="stat"><span class="stat-label">Highscore</span><span class="stat-value" id="highscore">0</span></div>
+            <div class="stat"><span class="stat-label">Turn</span><span class="stat-value turn" id="turn">-</span></div>
+        </section>
+
+        <button class="start-btn" id="startBtn" type="button">Start</button>
+        <button class="sound-btn" id="soundBtn" type="button" aria-label="Toggle sound">Sound: On</button>
+    </main>
     <script src="function.js"></script>
 </body>
 </html>
