@@ -193,10 +193,10 @@ body.game-over { background: radial-gradient(circle at 50% 0%, #6b1020 0%, #1b08
 .pad-letter {
     position: absolute;
     font-size: clamp(1.6rem, 7vw, 2.6rem);
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1;
-    color: rgba(0, 0, 0, 0.22);
-    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.28);   /* pressed-in look */
+    color: rgba(255, 255, 255, 0.88);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
     transform: translate(-50%, -50%);
     pointer-events: none;
     user-select: none;
