@@ -192,20 +192,14 @@ body.game-over { background: radial-gradient(circle at 50% 0%, #6b1020 0%, #1b08
 
 .pad-letter {
     position: absolute;
-    width: 2.2em;
-    height: 2.2em;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: clamp(1.1rem, 5vw, 1.7rem);
-    font-weight: 800;
+    font-size: clamp(1.6rem, 7vw, 2.6rem);
+    font-weight: 700;
     line-height: 1;
-    color: #fff;
-    background: rgba(0, 0, 0, 0.22);
-    border: 2px solid rgba(255, 255, 255, 0.55);
-    border-radius: 50%;
+    color: rgba(0, 0, 0, 0.22);
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.28);   /* pressed-in look */
     transform: translate(-50%, -50%);
     pointer-events: none;
+    user-select: none;
 }
 
 /* centred inside each quarter, between the hub and the rim */
@@ -214,19 +208,4 @@ body.game-over { background: radial-gradient(circle at 50% 0%, #6b1020 0%, #1b08
 .block-3 .pad-letter { top: 48%; left: 52%; }
 .block-4 .pad-letter { top: 48%; left: 48%; }
 
-.hint { color: var(--muted); font-size: 0.8rem; margin-top: -8px; }
-.hint kbd {
-    display: inline-block;
-    min-width: 1.6em;
-    padding: 1px 6px;
-    margin: 0 2px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-bottom-width: 2px;
-    border-radius: 6px;
-    font: inherit;
-    font-weight: 600;
-    color: var(--text);
-    text-align: center;
-}
 
-@media (hover: none) { .hint { display: none; } }

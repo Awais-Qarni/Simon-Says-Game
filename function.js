@@ -102,7 +102,7 @@ function playSequence() {
         busy = false;
         if (start) {
             board.classList.remove("locked");
-            statusEl.innerText = "Your turn! Repeat the pattern (A B C D)";
+            statusEl.innerText = "Your turn! Repeat the pattern";
             showTurn();
         }
     }, 700 + gameSeq.length * 700);
