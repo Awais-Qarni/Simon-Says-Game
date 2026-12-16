@@ -186,3 +186,37 @@ body.game-over { background: radial-gradient(circle at 50% 0%, #6b1020 0%, #1b08
 @media (max-width: 420px) {
     .app { padding-top: 16px; gap: 18px; }
 }
+
+/* Pad letters (A B C D) */
+.color-block { position: relative; touch-action: manipulation; }
+
+.pad-letter {
+    position: absolute;
+    font-size: clamp(1.4rem, 7vw, 2.2rem);
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+}
+
+.block-1 .pad-letter { top: 22%; left: 22%; }
+.block-2 .pad-letter { top: 22%; right: 22%; }
+.block-3 .pad-letter { bottom: 22%; left: 22%; }
+.block-4 .pad-letter { bottom: 22%; right: 22%; }
+
+.hint { color: var(--muted); font-size: 0.8rem; margin-top: -8px; }
+.hint kbd {
+    display: inline-block;
+    min-width: 1.6em;
+    padding: 1px 6px;
+    margin: 0 2px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-bottom-width: 2px;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: 600;
+    color: var(--text);
+    text-align: center;
+}
+
+@media (hover: none) { .hint { display: none; } }

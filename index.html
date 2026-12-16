@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <main class="app">
@@ -17,10 +17,10 @@
         </header>
 
         <div class="board" id="board">
-            <div class="color-block block-1" id="block-1" role="button" aria-label="Orange pad"></div>
-            <div class="color-block block-2" id="block-2" role="button" aria-label="Red pad"></div>
-            <div class="color-block block-3" id="block-3" role="button" aria-label="Pink pad"></div>
-            <div class="color-block block-4" id="block-4" role="button" aria-label="Purple pad"></div>
+            <div class="color-block block-1" id="block-1" role="button" aria-label="Orange pad"><span class="pad-letter">A</span></div>
+            <div class="color-block block-2" id="block-2" role="button" aria-label="Red pad"><span class="pad-letter">B</span></div>
+            <div class="color-block block-3" id="block-3" role="button" aria-label="Pink pad"><span class="pad-letter">C</span></div>
+            <div class="color-block block-4" id="block-4" role="button" aria-label="Purple pad"><span class="pad-letter">D</span></div>
             <div class="hub">
                 <span class="hub-label">Level</span>
                 <span class="hub-level" id="level">0</span>
@@ -33,9 +33,10 @@
             <div class="stat"><span class="stat-label">Turn</span><span class="stat-value turn" id="turn">-</span></div>
         </section>
 
+        <p class="hint">Keyboard: press <kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> to play</p>
         <button class="start-btn" id="startBtn" type="button">Start</button>
         <button class="sound-btn" id="soundBtn" type="button" aria-label="Toggle sound">Sound: On</button>
     </main>
-    <script src="function.js?v=2"></script>
+    <script src="function.js?v=3"></script>
 </body>
 </html>
